@@ -1,0 +1,7 @@
+# pack-refs with: peeled fully-peeled sorted 
+ccbfac676bfaa7eb82bf9076d36dd0e51daa412a refs/remotes/origin/antigravity-pwa
+5bd9c0db4512cab48cca91da2445a8a7fc3eb838 refs/remotes/origin/backend
+9b7923c0d37b8512a7686d49a09188625c9f5642 refs/remotes/origin/frontend
+5c4d36b7838841bb694bf107edc535e00594897b refs/remotes/origin/main
+ce7b6ea9a5473831708203336cb2af139a76ed94 refs/remotes/origin/revert-23-antigravity-pwa
+dd58ebf64eb8f18c38521494c8a82d8d78b8c332 refs/remotes/origin/revert-24-revert-23-antigravity-pwa
